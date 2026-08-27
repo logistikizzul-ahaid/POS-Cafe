@@ -1,0 +1,6 @@
+{
+  "name": "POS Cafe",
+  "description": "Aplikasi POS (Point of Sale) Cafe offline-first dengan Metro UI responsif portrait/landscape, manajemen produk, kasir cepat, varian & add-on, riwayat transaksi, laporan penjualan, dan struk thermal Bluetooth 58mm.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
